@@ -39,6 +39,7 @@
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HemashreeVI/leetcode-sync/tree/main/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/HemashreeVI/leetcode-sync/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/HemashreeVI/leetcode-sync/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/HemashreeVI/leetcode-sync/tree/master/3934-smallest-unique-subarray) |
@@ -62,6 +63,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/HemashreeVI/leetcode-sync/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/HemashreeVI/leetcode-sync/tree/master/3934-smallest-unique-subarray) |
 ## String
@@ -90,6 +92,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/HemashreeVI/leetcode-sync/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
