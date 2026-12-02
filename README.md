@@ -37,6 +37,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/HemashreeVI/leetcode-sync/tree/master/0011-container-with-most-water) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
+| [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HemashreeVI/leetcode-sync/tree/main/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/HemashreeVI/leetcode-sync/tree/master/1357-apply-discount-every-n-orders) |
@@ -63,6 +64,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/HemashreeVI/leetcode-sync/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/HemashreeVI/leetcode-sync/tree/master/3934-smallest-unique-subarray) |
@@ -70,6 +72,7 @@
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/HemashreeVI/leetcode-sync/tree/master/0006-zigzag-conversion) |
+| [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Tree
@@ -79,6 +82,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -167,6 +171,7 @@
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -175,11 +180,16 @@
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/HemashreeVI/leetcode-sync/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/HemashreeVI/leetcode-sync/tree/master/2076-process-restricted-friend-requests) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
 
 </details>
