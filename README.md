@@ -60,6 +60,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/HemashreeVI/leetcode-sync/tree/master/0011-container-with-most-water) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
@@ -75,6 +76,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/HemashreeVI/leetcode-sync/tree/master/0006-zigzag-conversion) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
@@ -152,6 +154,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/HemashreeVI/leetcode-sync/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Minimax
@@ -197,6 +200,10 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
 
 </details>
