@@ -40,6 +40,7 @@
 | [0031-next-permutation](https://github.com/HemashreeVI/leetcode-sync/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/HemashreeVI/leetcode-sync/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/HemashreeVI/leetcode-sync/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
@@ -59,6 +60,7 @@
 | [0012-integer-to-roman](https://github.com/HemashreeVI/leetcode-sync/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
@@ -245,6 +247,10 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
 
 </details>
