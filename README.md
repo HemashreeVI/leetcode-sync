@@ -57,6 +57,7 @@
 | [0002-add-two-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/HemashreeVI/leetcode-sync/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/HemashreeVI/leetcode-sync/tree/master/0012-integer-to-roman) |
+| [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
@@ -237,6 +238,10 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/HemashreeVI/leetcode-sync/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
 
 </details>
