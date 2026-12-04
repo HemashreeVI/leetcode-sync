@@ -78,6 +78,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/HemashreeVI/leetcode-sync/tree/master/0006-zigzag-conversion) |
+| [0008-string-to-integer-atoi](https://github.com/HemashreeVI/leetcode-sync/tree/master/0008-string-to-integer-atoi) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
