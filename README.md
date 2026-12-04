@@ -62,6 +62,7 @@
 | [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
+| [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
@@ -253,6 +254,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
+| [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
 ## Matrix
 |  |
 | ------- |
@@ -277,6 +279,10 @@
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
 
 </details>
