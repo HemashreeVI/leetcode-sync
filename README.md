@@ -74,6 +74,7 @@
 | [0989-add-to-array-form-of-integer](https://github.com/HemashreeVI/leetcode-sync/tree/master/0989-add-to-array-form-of-integer) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 | [1006-clumsy-factorial](https://github.com/HemashreeVI/leetcode-sync/tree/master/1006-clumsy-factorial) |
+| [1012-numbers-with-repeated-digits](https://github.com/HemashreeVI/leetcode-sync/tree/master/1012-numbers-with-repeated-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
 | [3360-stone-removal-game](https://github.com/HemashreeVI/leetcode-sync/tree/master/3360-stone-removal-game) |
@@ -203,6 +204,7 @@
 | [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
 | [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
+| [1012-numbers-with-repeated-digits](https://github.com/HemashreeVI/leetcode-sync/tree/master/1012-numbers-with-repeated-digits) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/HemashreeVI/leetcode-sync/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Minimax
