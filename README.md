@@ -62,6 +62,7 @@
 | [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
+| [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
@@ -108,6 +109,7 @@
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -186,6 +188,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
+| [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/HemashreeVI/leetcode-sync/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Minimax
@@ -266,6 +269,14 @@
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
 
 </details>
