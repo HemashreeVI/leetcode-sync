@@ -56,6 +56,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/HemashreeVI/leetcode-sync/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/HemashreeVI/leetcode-sync/tree/master/0012-integer-to-roman) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
@@ -74,6 +75,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/HemashreeVI/leetcode-sync/tree/master/0012-integer-to-roman) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HemashreeVI/leetcode-sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0041-first-missing-positive](https://github.com/HemashreeVI/leetcode-sync/tree/master/0041-first-missing-positive) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
@@ -88,6 +90,7 @@
 | [0006-zigzag-conversion](https://github.com/HemashreeVI/leetcode-sync/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/HemashreeVI/leetcode-sync/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
+| [0012-integer-to-roman](https://github.com/HemashreeVI/leetcode-sync/tree/master/0012-integer-to-roman) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HemashreeVI/leetcode-sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/HemashreeVI/leetcode-sync/tree/master/0038-count-and-say) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
