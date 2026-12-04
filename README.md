@@ -89,6 +89,7 @@
 | [0008-string-to-integer-atoi](https://github.com/HemashreeVI/leetcode-sync/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HemashreeVI/leetcode-sync/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0038-count-and-say](https://github.com/HemashreeVI/leetcode-sync/tree/master/0038-count-and-say) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
