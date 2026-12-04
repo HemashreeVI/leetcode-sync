@@ -73,6 +73,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/HemashreeVI/leetcode-sync/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/HemashreeVI/leetcode-sync/tree/master/0989-add-to-array-form-of-integer) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
+| [1006-clumsy-factorial](https://github.com/HemashreeVI/leetcode-sync/tree/master/1006-clumsy-factorial) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
 | [3360-stone-removal-game](https://github.com/HemashreeVI/leetcode-sync/tree/master/3360-stone-removal-game) |
@@ -193,6 +194,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/0043-multiply-strings) |
+| [1006-clumsy-factorial](https://github.com/HemashreeVI/leetcode-sync/tree/master/1006-clumsy-factorial) |
 | [3360-stone-removal-game](https://github.com/HemashreeVI/leetcode-sync/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
@@ -313,6 +315,10 @@
 |  |
 | ------- |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
+## Stack
+|  |
+| ------- |
+| [1006-clumsy-factorial](https://github.com/HemashreeVI/leetcode-sync/tree/master/1006-clumsy-factorial) |
 <!---LeetCode Topics End-->
 
 </details>
