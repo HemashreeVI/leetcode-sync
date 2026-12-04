@@ -79,6 +79,7 @@
 | [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/HemashreeVI/leetcode-sync/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/HemashreeVI/leetcode-sync/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
 ## Design
 |  |
 | ------- |
@@ -156,6 +158,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/HemashreeVI/leetcode-sync/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Minimax
