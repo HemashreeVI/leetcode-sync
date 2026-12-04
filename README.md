@@ -35,6 +35,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/HemashreeVI/leetcode-sync/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HemashreeVI/leetcode-sync/tree/master/0031-next-permutation) |
@@ -92,6 +93,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/HemashreeVI/leetcode-sync/tree/master/0012-integer-to-roman) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HemashreeVI/leetcode-sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0041-first-missing-positive](https://github.com/HemashreeVI/leetcode-sync/tree/master/0041-first-missing-positive) |
