@@ -99,11 +99,13 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/0002-add-two-numbers) |
+| [0024-swap-nodes-in-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/0024-swap-nodes-in-pairs) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
+| [0024-swap-nodes-in-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/0024-swap-nodes-in-pairs) |
 ## Design
 |  |
 | ------- |
