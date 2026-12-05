@@ -118,6 +118,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/HemashreeVI/leetcode-sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HemashreeVI/leetcode-sync/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
@@ -199,6 +200,7 @@
 | [0043-multiply-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/0043-multiply-strings) |
 | [1006-clumsy-factorial](https://github.com/HemashreeVI/leetcode-sync/tree/master/1006-clumsy-factorial) |
 | [3360-stone-removal-game](https://github.com/HemashreeVI/leetcode-sync/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/HemashreeVI/leetcode-sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -323,6 +325,7 @@
 |  |
 | ------- |
 | [1006-clumsy-factorial](https://github.com/HemashreeVI/leetcode-sync/tree/master/1006-clumsy-factorial) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/HemashreeVI/leetcode-sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
 
 </details>
