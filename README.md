@@ -52,6 +52,7 @@
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HemashreeVI/leetcode-sync/tree/main/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/HemashreeVI/leetcode-sync/tree/master/1357-apply-discount-every-n-orders) |
+| [2097-valid-arrangement-of-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/HemashreeVI/leetcode-sync/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/HemashreeVI/leetcode-sync/tree/master/3934-smallest-unique-subarray) |
@@ -130,6 +131,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/HemashreeVI/leetcode-sync/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -253,6 +255,7 @@
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/HemashreeVI/leetcode-sync/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/HemashreeVI/leetcode-sync/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -326,6 +329,18 @@
 | ------- |
 | [1006-clumsy-factorial](https://github.com/HemashreeVI/leetcode-sync/tree/master/1006-clumsy-factorial) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/HemashreeVI/leetcode-sync/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
 
 </details>
