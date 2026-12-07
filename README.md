@@ -117,6 +117,7 @@
 | [0038-count-and-say](https://github.com/HemashreeVI/leetcode-sync/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/0043-multiply-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HemashreeVI/leetcode-sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HemashreeVI/leetcode-sync/tree/main/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/HemashreeVI/leetcode-sync/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -194,6 +195,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/HemashreeVI/leetcode-sync/tree/master/0011-container-with-most-water) |
 | [0976-largest-perimeter-triangle](https://github.com/HemashreeVI/leetcode-sync/tree/master/0976-largest-perimeter-triangle) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HemashreeVI/leetcode-sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/HemashreeVI/leetcode-sync/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Simulation
@@ -212,6 +214,7 @@
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 | [1012-numbers-with-repeated-digits](https://github.com/HemashreeVI/leetcode-sync/tree/master/1012-numbers-with-repeated-digits) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HemashreeVI/leetcode-sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/HemashreeVI/leetcode-sync/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Minimax
 |  |
