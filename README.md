@@ -37,6 +37,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/HemashreeVI/leetcode-sync/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HemashreeVI/leetcode-sync/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/HemashreeVI/leetcode-sync/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -86,6 +87,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/HemashreeVI/leetcode-sync/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HemashreeVI/leetcode-sync/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
@@ -239,6 +241,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0018-4sum) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
 | [0976-largest-perimeter-triangle](https://github.com/HemashreeVI/leetcode-sync/tree/master/0976-largest-perimeter-triangle) |
