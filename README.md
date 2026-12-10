@@ -340,6 +340,7 @@
 | ------- |
 | [0047-permutations-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/HemashreeVI/leetcode-sync/tree/master/0051-n-queens) |
+| [0077-combinations](https://github.com/HemashreeVI/leetcode-sync/tree/master/0077-combinations) |
 | [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 ## Newton's Method
