@@ -73,6 +73,7 @@
 | [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/HemashreeVI/leetcode-sync/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/HemashreeVI/leetcode-sync/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
@@ -224,6 +225,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
+| [0062-unique-paths](https://github.com/HemashreeVI/leetcode-sync/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 | [1012-numbers-with-repeated-digits](https://github.com/HemashreeVI/leetcode-sync/tree/master/1012-numbers-with-repeated-digits) |
@@ -370,6 +372,10 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/HemashreeVI/leetcode-sync/tree/master/0051-n-queens) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/HemashreeVI/leetcode-sync/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
 
 </details>
