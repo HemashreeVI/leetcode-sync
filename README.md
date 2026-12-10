@@ -44,6 +44,7 @@
 | [0041-first-missing-positive](https://github.com/HemashreeVI/leetcode-sync/tree/master/0041-first-missing-positive) |
 | [0047-permutations-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/HemashreeVI/leetcode-sync/tree/master/0051-n-queens) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
@@ -323,6 +324,7 @@
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/HemashreeVI/leetcode-sync/tree/master/0051-n-queens) |
 | [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 ## Newton's Method
@@ -362,6 +364,10 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/HemashreeVI/leetcode-sync/tree/master/2301-match-substring-after-replacement) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/HemashreeVI/leetcode-sync/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
 
 </details>
