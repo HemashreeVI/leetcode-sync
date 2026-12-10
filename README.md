@@ -47,6 +47,7 @@
 | [0051-n-queens](https://github.com/HemashreeVI/leetcode-sync/tree/master/0051-n-queens) |
 | [0064-minimum-path-sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/HemashreeVI/leetcode-sync/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/HemashreeVI/leetcode-sync/tree/master/0075-sort-colors) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
@@ -99,6 +100,7 @@
 | [0018-4sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HemashreeVI/leetcode-sync/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/HemashreeVI/leetcode-sync/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/HemashreeVI/leetcode-sync/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HemashreeVI/leetcode-sync/tree/master/3884-first-matching-character-from-both-ends) |
@@ -264,6 +266,7 @@
 | [0015-3sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0047-permutations-ii) |
+| [0075-sort-colors](https://github.com/HemashreeVI/leetcode-sync/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
 | [0976-largest-perimeter-triangle](https://github.com/HemashreeVI/leetcode-sync/tree/master/0976-largest-perimeter-triangle) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
@@ -346,6 +349,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/HemashreeVI/leetcode-sync/tree/master/0075-sort-colors) |
 | [0976-largest-perimeter-triangle](https://github.com/HemashreeVI/leetcode-sync/tree/master/0976-largest-perimeter-triangle) |
 ## Polygons
 |  |
@@ -384,6 +388,10 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/HemashreeVI/leetcode-sync/tree/master/0062-unique-paths) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/HemashreeVI/leetcode-sync/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
 
 </details>
