@@ -42,6 +42,7 @@
 | [0031-next-permutation](https://github.com/HemashreeVI/leetcode-sync/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/HemashreeVI/leetcode-sync/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/HemashreeVI/leetcode-sync/tree/master/0041-first-missing-positive) |
+| [0047-permutations-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
@@ -251,6 +252,7 @@
 | ------- |
 | [0015-3sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0047-permutations-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
 | [0976-largest-perimeter-triangle](https://github.com/HemashreeVI/leetcode-sync/tree/master/0976-largest-perimeter-triangle) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
@@ -320,6 +322,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0047-permutations-ii) |
 | [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 ## Newton's Method
