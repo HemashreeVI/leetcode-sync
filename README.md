@@ -95,6 +95,7 @@
 | [0015-3sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HemashreeVI/leetcode-sync/tree/master/0031-next-permutation) |
+| [0061-rotate-list](https://github.com/HemashreeVI/leetcode-sync/tree/master/0061-rotate-list) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HemashreeVI/leetcode-sync/tree/master/3884-first-matching-character-from-both-ends) |
@@ -149,6 +150,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/0024-swap-nodes-in-pairs) |
+| [0061-rotate-list](https://github.com/HemashreeVI/leetcode-sync/tree/master/0061-rotate-list) |
 ## Recursion
 |  |
 | ------- |
