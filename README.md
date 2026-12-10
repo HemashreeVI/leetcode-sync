@@ -49,6 +49,7 @@
 | [0074-search-a-2d-matrix](https://github.com/HemashreeVI/leetcode-sync/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/HemashreeVI/leetcode-sync/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/HemashreeVI/leetcode-sync/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/HemashreeVI/leetcode-sync/tree/master/0079-word-search) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
@@ -133,6 +134,7 @@
 | [0038-count-and-say](https://github.com/HemashreeVI/leetcode-sync/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/0043-multiply-strings) |
 | [0072-edit-distance](https://github.com/HemashreeVI/leetcode-sync/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/HemashreeVI/leetcode-sync/tree/master/0079-word-search) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HemashreeVI/leetcode-sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
@@ -148,6 +150,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/HemashreeVI/leetcode-sync/tree/master/0079-word-search) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/HemashreeVI/leetcode-sync/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/2097-valid-arrangement-of-pairs) |
@@ -317,6 +320,7 @@
 | [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
 | [0064-minimum-path-sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/HemashreeVI/leetcode-sync/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/HemashreeVI/leetcode-sync/tree/master/0079-word-search) |
 ## Geometry
 |  |
 | ------- |
@@ -344,6 +348,7 @@
 | [0051-n-queens](https://github.com/HemashreeVI/leetcode-sync/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/HemashreeVI/leetcode-sync/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/HemashreeVI/leetcode-sync/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/HemashreeVI/leetcode-sync/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 ## Newton's Method
