@@ -418,6 +418,10 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/HemashreeVI/leetcode-sync/tree/master/0075-sort-colors) |
+## Database
+|  |
+| ------- |
+| [0178-rank-scores](https://github.com/HemashreeVI/leetcode-sync/tree/master/0178-rank-scores) |
 <!---LeetCode Topics End-->
 
 </details>
