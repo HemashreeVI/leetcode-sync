@@ -45,6 +45,7 @@
 | [0047-permutations-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/HemashreeVI/leetcode-sync/tree/master/0051-n-queens) |
+| [0064-minimum-path-sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0064-minimum-path-sum) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
@@ -226,6 +227,7 @@
 | [0005-longest-palindromic-substring](https://github.com/HemashreeVI/leetcode-sync/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/HemashreeVI/leetcode-sync/tree/master/0010-regular-expression-matching) |
 | [0062-unique-paths](https://github.com/HemashreeVI/leetcode-sync/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0064-minimum-path-sum) |
 | [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 | [1012-numbers-with-repeated-digits](https://github.com/HemashreeVI/leetcode-sync/tree/master/1012-numbers-with-repeated-digits) |
@@ -304,6 +306,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/HemashreeVI/leetcode-sync/tree/master/0048-rotate-image) |
+| [0064-minimum-path-sum](https://github.com/HemashreeVI/leetcode-sync/tree/master/0064-minimum-path-sum) |
 ## Geometry
 |  |
 | ------- |
