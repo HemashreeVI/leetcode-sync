@@ -107,6 +107,7 @@
 | [0075-sort-colors](https://github.com/HemashreeVI/leetcode-sync/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0086-partition-list](https://github.com/HemashreeVI/leetcode-sync/tree/master/0086-partition-list) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HemashreeVI/leetcode-sync/tree/master/3884-first-matching-character-from-both-ends) |
@@ -167,6 +168,7 @@
 | [0061-rotate-list](https://github.com/HemashreeVI/leetcode-sync/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/HemashreeVI/leetcode-sync/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0086-partition-list](https://github.com/HemashreeVI/leetcode-sync/tree/master/0086-partition-list) |
 ## Recursion
 |  |
 | ------- |
