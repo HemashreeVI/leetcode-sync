@@ -425,6 +425,7 @@
 | [0177-nth-highest-salary](https://github.com/HemashreeVI/leetcode-sync/tree/master/0177-nth-highest-salary) |
 | [0178-rank-scores](https://github.com/HemashreeVI/leetcode-sync/tree/master/0178-rank-scores) |
 | [0262-trips-and-users](https://github.com/HemashreeVI/leetcode-sync/tree/master/0262-trips-and-users) |
+| [0584-find-customer-referee](https://github.com/HemashreeVI/leetcode-sync/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
 
 </details>
