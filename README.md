@@ -52,6 +52,7 @@
 | [0079-word-search](https://github.com/HemashreeVI/leetcode-sync/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0090-subsets-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0090-subsets-ii) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0349-intersection-of-two-arrays) |
@@ -324,6 +325,7 @@
 | [0029-divide-two-integers](https://github.com/HemashreeVI/leetcode-sync/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/HemashreeVI/leetcode-sync/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0090-subsets-ii) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 ## Matrix
 |  |
@@ -361,6 +363,7 @@
 | [0078-subsets](https://github.com/HemashreeVI/leetcode-sync/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/HemashreeVI/leetcode-sync/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/HemashreeVI/leetcode-sync/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/HemashreeVI/leetcode-sync/tree/master/0090-subsets-ii) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 ## Newton's Method
 |  |
