@@ -151,6 +151,7 @@
 | [0091-decode-ways](https://github.com/HemashreeVI/leetcode-sync/tree/master/0091-decode-ways) |
 | [1202-smallest-string-with-swaps](https://github.com/HemashreeVI/leetcode-sync/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/HemashreeVI/leetcode-sync/tree/master/1844-replace-all-digits-with-characters) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HemashreeVI/leetcode-sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HemashreeVI/leetcode-sync/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/HemashreeVI/leetcode-sync/tree/master/2301-match-substring-after-replacement) |
@@ -268,6 +269,7 @@
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
 | [1012-numbers-with-repeated-digits](https://github.com/HemashreeVI/leetcode-sync/tree/master/1012-numbers-with-repeated-digits) |
 | [1510-stone-game-iv](https://github.com/HemashreeVI/leetcode-sync/tree/master/1510-stone-game-iv) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/HemashreeVI/leetcode-sync/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HemashreeVI/leetcode-sync/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/HemashreeVI/leetcode-sync/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/HemashreeVI/leetcode-sync/tree/master/3946-maximum-number-of-items-from-sale-i) |
