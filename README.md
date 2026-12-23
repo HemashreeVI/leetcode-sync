@@ -65,6 +65,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/HemashreeVI/leetcode-sync/tree/main/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/HemashreeVI/leetcode-sync/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/HemashreeVI/leetcode-sync/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/HemashreeVI/leetcode-sync/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/HemashreeVI/leetcode-sync/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/HemashreeVI/leetcode-sync/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/HemashreeVI/leetcode-sync/tree/master/2301-match-substring-after-replacement) |
@@ -411,6 +412,7 @@
 |  |
 | ------- |
 | [1006-clumsy-factorial](https://github.com/HemashreeVI/leetcode-sync/tree/master/1006-clumsy-factorial) |
+| [2104-sum-of-subarray-ranges](https://github.com/HemashreeVI/leetcode-sync/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/HemashreeVI/leetcode-sync/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
@@ -452,6 +454,10 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/HemashreeVI/leetcode-sync/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/HemashreeVI/leetcode-sync/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
 
 </details>
