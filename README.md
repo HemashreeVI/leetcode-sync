@@ -92,6 +92,7 @@
 | [0096-unique-binary-search-trees](https://github.com/HemashreeVI/leetcode-sync/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/HemashreeVI/leetcode-sync/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/HemashreeVI/leetcode-sync/tree/main/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/HemashreeVI/leetcode-sync/tree/master/0319-bulb-switcher) |
 | [0976-largest-perimeter-triangle](https://github.com/HemashreeVI/leetcode-sync/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/HemashreeVI/leetcode-sync/tree/master/0989-add-to-array-form-of-integer) |
 | [0996-number-of-squareful-arrays](https://github.com/HemashreeVI/leetcode-sync/tree/master/0996-number-of-squareful-arrays) |
@@ -458,6 +459,10 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/HemashreeVI/leetcode-sync/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/HemashreeVI/leetcode-sync/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 </details>
